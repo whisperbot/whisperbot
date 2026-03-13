@@ -8,7 +8,12 @@
 - 持续沉淀 AI 工作流，提升团队效率
 
 ## 🧩 Featured Repositories
-- **pm-ai-portfolio**: PM 在 AI 时代的公开作品集（方法论 + 模板 + 工作流）
+- **pm-ai-portfolio**: PM 在 AI 时代的公开作品集（Showcase + 方法论 + 模板 + 工作流）
+- **vibe-automation-lab**: 自动化脚本与工作流实验室（可协作开源）
+
+## ✨ Latest Highlights
+- 上线首个代表项目：Showcase 01｜AI Music（2024-2025）
+- PRD 模板升级为 Lite + Pro 双版本
 
 ## 🛠️ 我关注的能力
 - 问题定义与优先级判断
